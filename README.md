@@ -116,3 +116,8 @@ npm run start
 ```bash
 npm run type-check
 ```
+
+## Repositorio y despliegue
+
+- **Repositorio:** https://github.com/Nicolas-Munar-Rivera/PokeDex-App.git
+- **Deploy:** https://poke-dex-app-orcin.vercel.app/
